@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bussey Neue Type Tester</title>
+    <style>
+        @font-face {
+            font-family: 'Bussey Neue';
+            src: url(data:font/opentype;base64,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) format('opentype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            padding: 40px;
+            background: #ffffff;
+            color: #121212;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+        }
+
+        .settings-container {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            align-items: center;
+            padding-bottom: 24px;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #121212;
+            font-size: 15px;
+        }
+
+        .font-name {
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .control-label {
+            text-transform: uppercase;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            min-width: 50px;
+        }
+
+        .align-buttons {
+            display: flex;
+            gap: 8px;
+        }
+
+        .align-btn {
+            width: 32px;
+            height: 32px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 4px;
+            transition: opacity 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.4;
+        }
+
+        .align-btn:hover {
+            opacity: 0.7;
+        }
+
+        .align-btn.active {
+            opacity: 1;
+        }
+
+        .align-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 150px;
+            height: 2px;
+            background: #121212;
+            outline: none;
+            cursor: pointer;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 16px;
+            height: 16px;
+            background: white;
+            border: 2px solid #121212;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        input[type="range"]::-moz-range-thumb {
+            width: 16px;
+            height: 16px;
+            background: white;
+            border: 2px solid #121212;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .slider-value {
+            font-size: 13px;
+            min-width: 40px;
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .type-tester-text {
+            margin-top: 40px;
+        }
+
+        .editable-text {
+            font-family: 'Bussey Neue', serif;
+            font-size: 70px;
+            line-height: 1;
+            text-align: left;
+            outline: none;
+            word-break: break-word;
+            overflow-wrap: break-word;
+            white-space: pre-wrap;
+            min-height: 200px;
+            user-select: text;
+            -webkit-user-select: text;
+            cursor: text;
+        }
+
+        .editable-text:empty:before {
+            content: attr(data-placeholder);
+            color: #999;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .settings-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .editable-text {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="settings-container">
+            <div class="font-name">Bussey Neue Regular</div>
+            
+            <div class="control-group">
+                <span class="control-label">ALIGN</span>
+                <div class="align-buttons">
+                    <button class="align-btn active" data-align="left" title="Align left">
+                        <svg viewBox="0 0 125 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="29" width="114" height="9" fill="currentColor"/>
+                            <rect x="5" y="48" width="81" height="9" fill="currentColor"/>
+                            <rect x="5" y="67" width="56" height="9" fill="currentColor"/>
+                            <rect x="5" y="86" width="100" height="9" fill="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="align-btn" data-align="center" title="Align center">
+                        <svg viewBox="0 0 125 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="29" width="114" height="9" fill="currentColor"/>
+                            <rect x="21" y="48" width="81" height="9" fill="currentColor"/>
+                            <rect x="34" y="67" width="56" height="9" fill="currentColor"/>
+                            <rect x="12" y="86" width="100" height="9" fill="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="align-btn" data-align="right" title="Align right">
+                        <svg viewBox="0 0 125 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="29" width="114" height="9" fill="currentColor"/>
+                            <rect x="38" y="48" width="81" height="9" fill="currentColor"/>
+                            <rect x="63" y="67" width="56" height="9" fill="currentColor"/>
+                            <rect x="19" y="86" width="100" height="9" fill="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="align-btn" data-align="justify" title="Justify">
+                        <svg viewBox="0 0 125 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="29" width="114" height="9" fill="currentColor"/>
+                            <rect x="51" y="48" width="68" height="9" fill="currentColor"/>
+                            <rect x="5" y="48" width="25" height="9" fill="currentColor"/>
+                            <rect x="63" y="67" width="56" height="9" fill="currentColor"/>
+                            <rect x="5" y="67" width="46" height="9" fill="currentColor"/>
+                            <rect x="5" y="86" width="33" height="9" fill="currentColor"/>
+                            <rect x="46" y="86" width="73" height="9" fill="currentColor"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <span class="control-label">SIZE</span>
+                <input type="range" id="fontSizeSlider" min="70" max="350" value="70" step="1">
+                <span class="slider-value" id="fontSizeValue">70</span>
+            </div>
+
+            <div class="control-group">
+                <span class="control-label">HEIGHT</span>
+                <input type="range" id="lineHeightSlider" min="0.8" max="1.5" value="1" step="0.05">
+                <span class="slider-value" id="lineHeightValue">1.0</span>
+            </div>
+        </div>
+
+        <div class="type-tester-text">
+            <div 
+                class="editable-text" 
+                contenteditable="true" 
+                data-placeholder="Type something..."
+                spellcheck="false"
+            >Jubedalt möirgav lõukoer hüppas tänaval. 
+The quick brown fox jumps over a lazy dog.</div>
+        </div>
+    </div>
+
+    <script>
+        // Get elements
+        const editableText = document.querySelector('.editable-text');
+        const fontSizeSlider = document.getElementById('fontSizeSlider');
+        const fontSizeValue = document.getElementById('fontSizeValue');
+        const lineHeightSlider = document.getElementById('lineHeightSlider');
+        const lineHeightValue = document.getElementById('lineHeightValue');
+        const alignButtons = document.querySelectorAll('.align-btn');
+
+        // Font size control
+        fontSizeSlider.addEventListener('input', (e) => {
+            const size = e.target.value;
+            editableText.style.fontSize = size + 'px';
+            fontSizeValue.textContent = size;
+        });
+
+        // Line height control
+        lineHeightSlider.addEventListener('input', (e) => {
+            const height = parseFloat(e.target.value);
+            editableText.style.lineHeight = height;
+            lineHeightValue.textContent = height.toFixed(2);
+        });
+
+        // Text alignment control
+        alignButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                alignButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+                // Apply alignment
+                const alignment = button.dataset.align;
+                editableText.style.textAlign = alignment;
+            });
+        });
+
+        // Save state to localStorage
+        function saveState() {
+            const state = {
+                text: editableText.textContent,
+                fontSize: fontSizeSlider.value,
+                lineHeight: lineHeightSlider.value,
+                alignment: document.querySelector('.align-btn.active').dataset.align
+            };
+            localStorage.setItem('busseyTypeTesterState', JSON.stringify(state));
+        }
+
+        // Load state from localStorage
+        function loadState() {
+            const saved = localStorage.getItem('busseyTypeTesterState');
+            if (saved) {
+                try {
+                    const state = JSON.parse(saved);
+                    
+                    if (state.text) {
+                        editableText.textContent = state.text;
+                    }
+                    
+                    if (state.fontSize) {
+                        fontSizeSlider.value = state.fontSize;
+                        editableText.style.fontSize = state.fontSize + 'px';
+                        fontSizeValue.textContent = state.fontSize;
+                    }
+                    
+                    if (state.lineHeight) {
+                        lineHeightSlider.value = state.lineHeight;
+                        editableText.style.lineHeight = state.lineHeight;
+                        lineHeightValue.textContent = parseFloat(state.lineHeight).toFixed(2);
+                    }
+                    
+                    if (state.alignment) {
+                        alignButtons.forEach(btn => btn.classList.remove('active'));
+                        const activeBtn = document.querySelector(`[data-align="${state.alignment}"]`);
+                        if (activeBtn) {
+                            activeBtn.classList.add('active');
+                            editableText.style.textAlign = state.alignment;
+                        }
+                    }
+                } catch (e) {
+                    console.error('Error loading saved state:', e);
+                }
+            }
+        }
+
+        // Auto-save on changes
+        editableText.addEventListener('input', saveState);
+        fontSizeSlider.addEventListener('input', saveState);
+        lineHeightSlider.addEventListener('input', saveState);
+        alignButtons.forEach(btn => btn.addEventListener('click', saveState));
+
+        // Load saved state on page load
+        loadState();
+    </script>
+</body>
+</html>
